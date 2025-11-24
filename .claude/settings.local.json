@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill /F /PID 24220)",
+      "Bash(taskkill //F //PID 24220)",
+      "Bash(taskkill //F //PID 64256 2)",
+      "Bash(nul)",
+      "Bash(taskkill //F //PID 56292)",
+      "Bash(taskkill:*)",
+      "Bash(npm install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
